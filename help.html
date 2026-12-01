@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help &amp; Support / Ajuda e Suporte — Autocut Time Logger</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --card: #121722;
+      --subcard: #0e131d;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #ff5500;
+      --cyan: #22d3ee;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 36px 20px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 36px 40px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(255, 85, 0, 0.12);
+      border: 1px solid rgba(255, 85, 0, 0.3);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .lang-nav { display: flex; gap: 8px; }
+    .lang-nav a {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      color: #fff;
+      text-decoration: none;
+    }
+    .lang-nav a:hover { border-color: var(--accent); color: var(--accent); }
+    h1 { margin: 0 0 8px; font-size: 27px; color: #fff; }
+    .meta { color: var(--muted); font-size: 13.5px; margin-bottom: 26px; border-bottom: 1px solid var(--border); padding-bottom: 16px; }
+    .section-divider {
+      margin: 42px 0 28px;
+      border: 0;
+      border-top: 1px solid rgba(255, 85, 0, 0.35);
+    }
+    h2 { color: #fff; font-size: 18px; margin-top: 24px; margin-bottom: 8px; }
+    h3 { color: var(--accent); font-size: 15px; text-transform: uppercase; letter-spacing: 0.8px; margin-top: 8px; }
+    p, li { color: var(--text); font-size: 14.8px; }
+    ol, ul { padding-left: 22px; }
+    li { margin-bottom: 7px; }
+    .faq-item {
+      background: var(--subcard);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin: 12px 0;
+    }
+    .faq-q { font-weight: 700; color: #fff; margin-bottom: 6px; }
+    code {
+      font-family: "Cascadia Code", Consolas, monospace;
+      font-size: 13px;
+      color: var(--cyan);
+      background: rgba(255, 255, 255, 0.05);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 34px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer-links { display: flex; gap: 16px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="topbar">
+      <div class="badge">Autocut Time Logger · UXP Plugin for Adobe Premiere</div>
+      <nav class="lang-nav">
+        <a href="#en">English</a>
+        <a href="#pt-br">Português (BR)</a>
+      </nav>
+    </div>
+    <h1>Help &amp; Support / Ajuda e Suporte</h1>
+    <div class="meta">
+      <strong>Plugin ID:</strong> <code>74b7f7d1</code> &nbsp;·&nbsp;
+      <strong>Requirements:</strong> Premiere Pro 25.6+ (Windows &amp; macOS) &nbsp;·&nbsp;
+      <strong>Support:</strong> <a href="mailto:falecomjoellucas@gmail.com">falecomjoellucas@gmail.com</a>
+    </div>
+
+    <section id="en">
+      <h3>English (EN)</h3>
+
+      <h2>1. Installation via Adobe Creative Cloud Marketplace</h2>
+      <ol>
+        <li>Open the <strong>Adobe Creative Cloud Desktop</strong> application and go to <strong>Marketplace &gt; Plugins</strong>.</li>
+        <li>Search for <strong>Autocut Time Logger</strong> and complete your subscription and installation.</li>
+        <li>Launch <strong>Adobe Premiere</strong> (<strong>Premiere Pro 25.6</strong> or later).</li>
+        <li>Open the panel from the top menu: <code>Window &gt; UXP Plugins &gt; Autocut Time Logger</code>.</li>
+      </ol>
+
+      <h2>2. Quick Start Guide</h2>
+      <ol>
+        <li>Open a project with an active Timeline Sequence and double-click the source video clip in the Project panel to load it into the <strong>Source Monitor</strong>.</li>
+        <li>Click <strong>Target Source</strong> (top-right). The LED switches from blinking red to solid green, unlocking all editing controls and reading clip FPS and start timecode.</li>
+        <li>Choose <strong>REL</strong> (00:00:00:00 media start) or <strong>ABS</strong> (embedded camera start timecode).</li>
+        <li>Add cuts via <strong>+ Add Range</strong> (scroll over <code>HH</code>, <code>MM</code>, <code>SS</code>, or <code>FF</code>; hold <code>Shift</code> for 10x), <strong>Bulk Paste</strong>, or <strong>Import File</strong> (<code>.json</code>, <code>.srt</code>, <code>.vtt</code>, <code>.csv</code>, <code>.docx</code>, <code>.pdf</code>, <code>.rtf</code>, <code>.txt</code>).</li>
+        <li>Click <strong>Insert</strong> on any card or <strong>Insert All Cuts to Timeline</strong> for a single-undo compound insertion (<code>Ctrl+Z</code> / <code>Cmd+Z</code>).</li>
+      </ol>
+
+      <h2>3. Subscription, Cancellation &amp; Refunds FAQ</h2>
+      <div class="faq-item">
+        <div class="faq-q">How do I manage or cancel my subscription?</div>
+        <p>Sign in to your <strong>Adobe Creative Cloud Marketplace</strong> account (via Creative Cloud Desktop or web) under <em>Manage Plugins / Subscriptions</em>, or click the subscription management link included in your <strong>FastSpring</strong> purchase receipt email.</p>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How do I request a refund?</div>
+        <p>Billing and refunds are processed by the <strong>Adobe Creative Cloud Marketplace</strong> and its Merchant of Record (<strong>FastSpring</strong>). Use the support/refund link in your FastSpring receipt email or your Adobe account billing page.</p>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What happens to my projects if I cancel?</div>
+        <p>All your local files, <code>.prproj</code> projects, timelines, and media remain 100% untouched on your computer.</p>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Need technical support?</div>
+        <p>Email <a href="mailto:falecomjoellucas@gmail.com">falecomjoellucas@gmail.com</a> with your Adobe Premiere version, operating system (Windows/macOS), and a brief description of the issue.</p>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section id="pt-br" lang="pt-BR">
+      <h3>Português (PT-BR)</h3>
+
+      <h2>1. Instalação via Adobe Creative Cloud Marketplace</h2>
+      <ol>
+        <li>Abra o aplicativo <strong>Adobe Creative Cloud Desktop</strong> e acesse <strong>Marketplace &gt; Plugins</strong>.</li>
+        <li>Pesquise por <strong>Autocut Time Logger</strong>, conclua a assinatura e clique em instalar.</li>
+        <li>Abra o <strong>Adobe Premiere</strong> (<strong>Premiere Pro 25.6</strong> ou superior).</li>
+        <li>Abra o painel no menu superior: <code>Window &gt; UXP Plugins &gt; Autocut Time Logger</code>.</li>
+      </ol>
+
+      <h2>2. Guia Rápido de Uso</h2>
+      <ol>
+        <li>Abra um projeto com uma sequência ativa na timeline e dê duplo-clique no vídeo bruto no painel Project para carregá-lo no <strong>Monitor de Source</strong>.</li>
+        <li>Clique em <strong>Target Source</strong> (canto superior direito). O LED muda de vermelho piscando para verde, liberando todos os controles e carregando o FPS e o timecode inicial do clipe.</li>
+        <li>Escolha <strong>REL</strong> (conta do zero) ou <strong>ABS</strong> (timecode inicial da câmera).</li>
+        <li>Adicione cortes em <strong>+ Add Range</strong> (use o scroll sobre <code>HH</code>, <code>MM</code>, <code>SS</code> ou <code>FF</code>; segure <code>Shift</code> para 10x), <strong>Bulk Paste</strong> ou <strong>Import File</strong> (<code>.json</code>, <code>.srt</code>, <code>.vtt</code>, <code>.csv</code>, <code>.docx</code>, <code>.pdf</code>, <code>.rtf</code>, <code>.txt</code>).</li>
+        <li>Clique em <strong>Insert</strong> ou <strong>Insert All Cuts to Timeline</strong> para inserir todos os cortes em um único <code>Ctrl+Z</code> / <code>Cmd+Z</code>.</li>
+      </ol>
+
+      <h2>3. Perguntas Frequentes (Assinatura, Cancelamento e Reembolso)</h2>
+      <div class="faq-item">
+        <div class="faq-q">Como gerenciar ou cancelar minha assinatura?</div>
+        <p>Acesse sua conta no <strong>Adobe Creative Cloud Marketplace</strong> (pelo aplicativo Creative Cloud Desktop ou web) em <em>Gerenciar Plugins / Assinaturas</em>, ou utilize o link de gerenciamento enviado no e-mail do recibo da <strong>FastSpring</strong>.</p>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Como solicitar reembolso?</div>
+        <p>As cobranças e reembolsos são processados pelo <strong>Adobe Creative Cloud Marketplace</strong> e seu Merchant of Record (<strong>FastSpring</strong>). Utilize o link no recibo da FastSpring ou o painel de faturamento da sua conta Adobe.</p>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Meus projetos e vídeos são afetados se eu cancelar?</div>
+        <p>Não. Todos os seus arquivos locais, projetos <code>.prproj</code>, timelines e mídias continuam 100% intactos no seu computador.</p>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Precisa de suporte técnico?</div>
+        <p>Envie um e-mail para <a href="mailto:falecomjoellucas@gmail.com">falecomjoellucas@gmail.com</a> informando a versão do Adobe Premiere, sistema operacional (Windows/macOS) e detalhes do problema.</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Joel Lucas Moura — Autocut Time Logger</span>
+      <div class="footer-links">
+        <a href="./privacy.html">Privacy Policy / Privacidade</a>
+        <a href="./terms.html">Terms of Service / Termos</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

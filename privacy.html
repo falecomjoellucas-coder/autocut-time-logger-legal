@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — Autocut Time Logger</title>
+  <title>Privacy Policy / Política de Privacidade — Autocut Time Logger</title>
   <style>
     :root {
       --bg: #0b0e14;
       --card: #121722;
+      --subcard: #0e131d;
       --border: rgba(255, 255, 255, 0.08);
       --text: #e2e8f0;
       --muted: #94a3b8;
@@ -17,19 +18,27 @@
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      padding: 40px 20px;
+      padding: 36px 20px;
       background: var(--bg);
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       line-height: 1.65;
     }
     main {
-      max-width: 780px;
+      max-width: 820px;
       margin: 0 auto;
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 36px 40px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 14px;
     }
     .badge {
       display: inline-block;
@@ -42,14 +51,38 @@
       border: 1px solid rgba(255, 85, 0, 0.3);
       padding: 3px 10px;
       border-radius: 999px;
-      margin-bottom: 12px;
     }
-    h1 { margin: 0 0 8px; font-size: 28px; color: #fff; }
-    .meta { color: var(--muted); font-size: 13.5px; margin-bottom: 28px; border-bottom: 1px solid var(--border); padding-bottom: 18px; }
-    h2 { color: #fff; font-size: 18px; margin-top: 28px; margin-bottom: 10px; }
-    p, li { color: var(--text); font-size: 15px; }
+    .lang-nav { display: flex; gap: 8px; }
+    .lang-nav a {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      color: #fff;
+      text-decoration: none;
+    }
+    .lang-nav a:hover { border-color: var(--accent); color: var(--accent); }
+    h1 { margin: 0 0 8px; font-size: 27px; color: #fff; }
+    .meta { color: var(--muted); font-size: 13.5px; margin-bottom: 26px; border-bottom: 1px solid var(--border); padding-bottom: 16px; }
+    .section-divider {
+      margin: 42px 0 28px;
+      border: 0;
+      border-top: 1px solid rgba(255, 85, 0, 0.35);
+    }
+    h2 { color: #fff; font-size: 18px; margin-top: 24px; margin-bottom: 8px; }
+    h3 { color: var(--accent); font-size: 15px; text-transform: uppercase; letter-spacing: 0.8px; margin-top: 8px; }
+    p, li { color: var(--text); font-size: 14.8px; }
     ul, ol { padding-left: 22px; }
-    li { margin-bottom: 6px; }
+    li { margin-bottom: 7px; }
+    .layer-box {
+      background: var(--subcard);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin: 12px 0;
+    }
     code {
       font-family: "Cascadia Code", Consolas, monospace;
       font-size: 13px;
@@ -61,7 +94,7 @@
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
     footer {
-      margin-top: 32px;
+      margin-top: 34px;
       padding-top: 16px;
       border-top: 1px solid var(--border);
       font-size: 13px;
@@ -69,62 +102,93 @@
       display: flex;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 12px;
     }
+    .footer-links { display: flex; gap: 16px; }
   </style>
 </head>
 <body>
   <main>
-    <div class="badge">Autocut Time Logger · Legal</div>
-    <h1>Privacy Policy</h1>
+    <div class="topbar">
+      <div class="badge">Autocut Time Logger · UXP Plugin for Adobe Premiere</div>
+      <nav class="lang-nav">
+        <a href="#en">English</a>
+        <a href="#pt-br">Português (BR)</a>
+      </nav>
+    </div>
+    <h1>Privacy Policy / Política de Privacidade</h1>
     <div class="meta">
-      <strong>Effective Date:</strong> December 1, 2026 &nbsp;·&nbsp;
+      <strong>Effective Date / Vigência:</strong> December 1, 2026 (1º de dezembro de 2026) &nbsp;·&nbsp;
       <strong>Plugin ID:</strong> <code>74b7f7d1</code> &nbsp;·&nbsp;
-      <strong>Platform:</strong> Adobe Premiere Pro (25.6+)
+      <strong>Compatibility:</strong> Premiere Pro 25.6+ (Windows &amp; macOS)
     </div>
 
-    <h2>1. Overview</h2>
-    <p><strong>Autocut Time Logger</strong> ("the Plugin") is a local, offline utility panel for Adobe Premiere Pro developed by Joel Lucas Moura. <strong>Autocut Time Logger does not collect, store, transmit, sell, or share any personal data, media files, transcripts, project information, or usage analytics.</strong></p>
-    <p>All processing runs 100% locally on your computer inside Adobe Premiere Pro's UXP sandbox.</p>
+    <section id="en">
+      <h3>English (EN)</h3>
 
-    <h2>2. Information We Do Not Collect</h2>
-    <p>The Plugin does <strong>not</strong> collect or transmit:</p>
-    <ul>
-      <li>Personal identification information (name, email, IP address, or device identifiers)</li>
-      <li>Video, audio, or Premiere Pro project files</li>
-      <li>Transcripts, subtitles, scripts, spreadsheets, or timecode notes</li>
-      <li>Telemetry, crash reports, cookies, or tracking analytics</li>
-    </ul>
-    <p>No separate third-party user account, sign-in, or external API key is required inside Autocut Time Logger. Monthly subscription billing and payment processing are handled exclusively by <strong>Adobe Creative Cloud Marketplace / Adobe Exchange</strong> — the developer never receives, processes, or stores your payment card or billing details.</p>
+      <h2>1. Overview</h2>
+      <p><strong>Autocut Time Logger</strong> ("the Plugin") is a 100% local, offline <strong>UXP Plugin for Adobe Premiere</strong> (compatible with <strong>Premiere Pro 25.6</strong> and later), developed by Joel Lucas Moura. <strong>The Plugin does not collect, store on external servers, transmit, sell, or share any personal data, media files, transcripts, project timelines, or usage analytics.</strong></p>
+      <p>All timecode parsing, file reading, and timeline edits run locally inside Adobe Premiere's UXP sandbox with zero background network calls.</p>
 
-    <h2>3. Permissions Used and Why</h2>
-    <ol>
-      <li><strong>Local File System (<code>localFileSystem: "request"</code>):</strong> Used exclusively when you click <em>Import File</em> or drag and drop a file (<code>.json</code>, <code>.srt</code>, <code>.vtt</code>, <code>.csv</code>, <code>.tsv</code>, <code>.txt</code>, <code>.docx</code>, <code>.doc</code>, <code>.rtf</code>, <code>.pdf</code>, <code>.md</code>) to extract timecodes locally. Access is granted strictly per selected file through the native file dialog.</li>
-      <li><strong>Clipboard (<code>clipboard: "readAndWrite"</code>):</strong> Used exclusively when you click <em>Paste Clipboard</em> or paste text into the Bulk Paste drawer or timecode visors. Clipboard data is processed only in local memory.</li>
-      <li><strong>Premiere Pro Host API (<code>premierepro</code>):</strong> Used locally to read Source Monitor clip metadata (clip name, FPS, start timecode, In/Out marks) and insert marked cuts and sequence markers into your active timeline sequence.</li>
-    </ol>
+      <h2>2. Payments &amp; Subscription — Three Independent Layers</h2>
+      <p>Autocut Time Logger is offered as a recurring subscription through the <strong>Adobe Creative Cloud Marketplace</strong>. Payment and licensing data are handled across three independent layers:</p>
+      <div class="layer-box">
+        <ol>
+          <li><strong>Adobe Creative Cloud Marketplace (Adobe Inc.):</strong> Manages your Adobe ID account, installation, updates, and native subscription entitlement validation via the <em>Adobe Creative Cloud Desktop</em> app. Privacy Policy: <a href="https://www.adobe.com/privacy/policy.html" target="_blank" rel="noopener noreferrer">adobe.com/privacy/policy.html</a>.</li>
+          <li><strong>Merchant of Record &amp; Payments (FastSpring / Authorized Partners):</strong> Processes checkout, credit cards, invoicing, global taxes/VAT, recurring renewals, cancellations, and refunds. Privacy Policy: <a href="https://fastspring.com/privacy/" target="_blank" rel="noopener noreferrer">fastspring.com/privacy/</a>.</li>
+          <li><strong>Developer (Joel Lucas Moura):</strong> Never receives, accesses, processes, or stores your payment card or sensitive billing data. The developer only accesses non-sensitive Marketplace payout reports and emails voluntarily sent to support (<code>falecomjoellucas@gmail.com</code>).</li>
+        </ol>
+      </div>
 
-    <h2>4. Local Data Storage</h2>
-    <p>Autocut Time Logger saves your working cut list, labels, timecode reference mode (<code>REL</code> / <code>ABS</code>), and manual start timecode override locally in your Premiere Pro UXP storage (<code>localStorage</code> key <code>autocuttimelogger.state.v1</code>) so your session persists across restarts. You can clear this data at any time via the <em>Clear</em> button or by uninstalling the Plugin.</p>
+      <h2>3. Permissions Declared in <code>manifest.json</code> &amp; Local Storage</h2>
+      <ul>
+        <li><strong><code>localFileSystem: "request"</code>:</strong> Used exclusively when you click <em>Import File</em> or drag and drop a file (<code>.json</code>, <code>.srt</code>, <code>.vtt</code>, <code>.csv</code>, <code>.tsv</code>, <code>.txt</code>, <code>.docx</code>, <code>.doc</code>, <code>.rtf</code>, <code>.pdf</code>, <code>.md</code>). Access is granted strictly per file via the native OS picker; files are never uploaded.</li>
+        <li><strong><code>clipboard: "readAndWrite"</code>:</strong> Used exclusively when you click <em>Paste Clipboard</em> or paste text into Bulk Paste or timecode visors. Contents stay in local memory.</li>
+        <li><strong>Host API (<code>premierepro</code>):</strong> Used locally to read Source Monitor clip metadata (name, FPS, start timecode, In/Out marks) and insert cuts and markers into your active timeline sequence.</li>
+        <li><strong>Local Storage (<code>localStorage</code> key <code>autocuttimelogger.state.v1</code>):</strong> Stores only your cut list, labels, <code>REL</code>/<code>ABS</code> preference, and manual start TC locally on your computer. Click <em>Clear</em> or uninstall the Plugin to remove it at any time.</li>
+      </ul>
 
-    <h2>5. External Links</h2>
-    <p>The Plugin footer includes an optional link to the developer's LinkedIn profile. Clicking it opens your system browser outside Premiere Pro. The Plugin makes no background network requests.</p>
+      <h2>4. Legal Compliance (LGPD, Marco Civil da Internet &amp; GDPR)</h2>
+      <p>This Privacy Policy complies with Brazil's <strong>LGPD (Law No. 13.709/2018)</strong>, <strong>Marco Civil da Internet (Law No. 12.965/2014)</strong>, and the EU <strong>GDPR (Regulation (EU) 2016/679)</strong>. Because the Plugin collects no personal data, no tracking or profiling occurs. For support-email data inquiries, contact <a href="mailto:falecomjoellucas@gmail.com">falecomjoellucas@gmail.com</a>.</p>
+    </section>
 
-    <h2>6. Children's Privacy</h2>
-    <p>Autocut Time Logger does not knowingly collect data from anyone, including children under the age of 13 (or the applicable age of digital consent).</p>
+    <hr class="section-divider">
 
-    <h2>7. Changes to This Privacy Policy</h2>
-    <p>We may update this Privacy Policy periodically. Any changes will be reflected by updating the Effective Date at the top of this page.</p>
+    <section id="pt-br" lang="pt-BR">
+      <h3>Português (PT-BR)</h3>
 
-    <h2>8. Contact</h2>
-    <p><strong>Joel Lucas Moura</strong><br>
-      Email: <a href="mailto:falecomjoellucas@gmail.com">falecomjoellucas@gmail.com</a><br>
-      Support: <a href="https://www.linkedin.com/in/joellucasmoura/" target="_blank" rel="noopener noreferrer">linkedin.com/in/joellucasmoura</a>
-    </p>
+      <h2>1. Visão Geral</h2>
+      <p>O <strong>Autocut Time Logger</strong> ("o Plugin") é um <strong>UXP Plugin for Adobe Premiere</strong> (compatível com <strong>Premiere Pro 25.6</strong> e versões posteriores), desenvolvido por Joel Lucas Moura para operar <strong>100% offline e localmente</strong>. <strong>O Plugin não coleta, não armazena em servidores externos, não transmite, não vende e não compartilha dados pessoais, mídias, transcrições, projetos ou telemetria.</strong></p>
+      <p>Todo o parsing de timecodes, leitura de arquivos e inserção na timeline acontece localmente dentro do ambiente UXP do Adobe Premiere, sem chamadas de rede em segundo plano.</p>
+
+      <h2>2. Pagamentos e Assinatura — Três Camadas Independentes</h2>
+      <p>O Autocut Time Logger é distribuído como assinatura recorrente no <strong>Adobe Creative Cloud Marketplace</strong>, com separação em três camadas independentes:</p>
+      <div class="layer-box">
+        <ol>
+          <li><strong>Adobe Creative Cloud Marketplace (Adobe Inc.):</strong> Gerencia conta Adobe ID, instalação, atualizações e validação nativa da assinatura pelo aplicativo <em>Adobe Creative Cloud Desktop</em>. Política de Privacidade: <a href="https://www.adobe.com/br/privacy/policy.html" target="_blank" rel="noopener noreferrer">adobe.com/br/privacy/policy.html</a>.</li>
+          <li><strong>Merchant of Record e Pagamentos (FastSpring / Parceiros Autorizados):</strong> Processa checkout, cartão de crédito, faturamento, impostos globais/VAT, renovações recorrentes, cancelamentos e reembolsos. Política de Privacidade: <a href="https://fastspring.com/privacy/" target="_blank" rel="noopener noreferrer">fastspring.com/privacy/</a>.</li>
+          <li><strong>Desenvolvedor (Joel Lucas Moura):</strong> Nunca recebe, acessa, processa nem armazena dados de cartão de crédito ou pagamento; acessa apenas relatórios não sensíveis de repasse do Marketplace e e-mails enviados voluntariamente ao suporte (<code>falecomjoellucas@gmail.com</code>).</li>
+        </ol>
+      </div>
+
+      <h2>3. Permissões do <code>manifest.json</code> e Armazenamento Local</h2>
+      <ul>
+        <li><strong><code>localFileSystem: "request"</code>:</strong> Usada apenas quando você clica em <em>Import File</em> ou arrasta um arquivo (<code>.json</code>, <code>.srt</code>, <code>.vtt</code>, <code>.csv</code>, <code>.tsv</code>, <code>.txt</code>, <code>.docx</code>, <code>.doc</code>, <code>.rtf</code>, <code>.pdf</code>, <code>.md</code>) selecionado manualmente pelo seletor do sistema operacional. Nenhum arquivo sai do seu computador.</li>
+        <li><strong><code>clipboard: "readAndWrite"</code>:</strong> Usada apenas ao clicar em <em>Paste Clipboard</em> ou colar textos no Bulk Paste / visores de timecode.</li>
+        <li><strong>API Nativa (<code>premierepro</code>):</strong> Lê localmente metadados do clipe no Monitor de Source e insere cortes e marcadores na sequência ativa do Adobe Premiere.</li>
+        <li><strong>Armazenamento Local (<code>localStorage</code>, chave <code>autocuttimelogger.state.v1</code>):</strong> Guarda apenas sua lista de cortes, descrições, modo <code>REL</code>/<code>ABS</code> e <code>START</code> manual no seu disco. Clique em <em>Clear</em> ou desinstale o Plugin para apagar a qualquer momento.</li>
+      </ul>
+
+      <h2>4. Conformidade Legal (LGPD, Marco Civil da Internet e GDPR)</h2>
+      <p>Esta Política está em conformidade com a <strong>LGPD (Lei nº 13.709/2018)</strong>, o <strong>Marco Civil da Internet (Lei nº 12.965/2014)</strong> e o <strong>GDPR (Regulamento UE 2016/679)</strong>. Para solicitações sobre e-mails enviados voluntariamente ao suporte, escreva para <a href="mailto:falecomjoellucas@gmail.com">falecomjoellucas@gmail.com</a>.</p>
+    </section>
 
     <footer>
       <span>&copy; 2026 Joel Lucas Moura — Autocut Time Logger</span>
-      <a href="./terms.html">Terms of Service &rarr;</a>
+      <div class="footer-links">
+        <a href="./terms.html">Terms of Service / Termos</a>
+        <a href="./help.html">Help &amp; Support / Ajuda</a>
+      </div>
     </footer>
   </main>
 </body>

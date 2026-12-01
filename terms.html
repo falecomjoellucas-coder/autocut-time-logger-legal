@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Terms of Service — Autocut Time Logger</title>
+  <title>Terms of Service (EULA) / Termos de Serviço — Autocut Time Logger</title>
   <style>
     :root {
       --bg: #0b0e14;
       --card: #121722;
+      --subcard: #0e131d;
       --border: rgba(255, 255, 255, 0.08);
       --text: #e2e8f0;
       --muted: #94a3b8;
@@ -17,19 +18,27 @@
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      padding: 40px 20px;
+      padding: 36px 20px;
       background: var(--bg);
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       line-height: 1.65;
     }
     main {
-      max-width: 780px;
+      max-width: 820px;
       margin: 0 auto;
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 36px 40px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 14px;
     }
     .badge {
       display: inline-block;
@@ -42,14 +51,38 @@
       border: 1px solid rgba(255, 85, 0, 0.3);
       padding: 3px 10px;
       border-radius: 999px;
-      margin-bottom: 12px;
     }
-    h1 { margin: 0 0 8px; font-size: 28px; color: #fff; }
-    .meta { color: var(--muted); font-size: 13.5px; margin-bottom: 28px; border-bottom: 1px solid var(--border); padding-bottom: 18px; }
-    h2 { color: #fff; font-size: 18px; margin-top: 28px; margin-bottom: 10px; }
-    p, li { color: var(--text); font-size: 15px; }
+    .lang-nav { display: flex; gap: 8px; }
+    .lang-nav a {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      color: #fff;
+      text-decoration: none;
+    }
+    .lang-nav a:hover { border-color: var(--accent); color: var(--accent); }
+    h1 { margin: 0 0 8px; font-size: 27px; color: #fff; }
+    .meta { color: var(--muted); font-size: 13.5px; margin-bottom: 26px; border-bottom: 1px solid var(--border); padding-bottom: 16px; }
+    .section-divider {
+      margin: 42px 0 28px;
+      border: 0;
+      border-top: 1px solid rgba(255, 85, 0, 0.35);
+    }
+    h2 { color: #fff; font-size: 18px; margin-top: 24px; margin-bottom: 8px; }
+    h3 { color: var(--accent); font-size: 15px; text-transform: uppercase; letter-spacing: 0.8px; margin-top: 8px; }
+    p, li { color: var(--text); font-size: 14.8px; }
     ul { padding-left: 22px; }
-    li { margin-bottom: 6px; }
+    li { margin-bottom: 7px; }
+    .notice-box {
+      background: var(--subcard);
+      border-left: 3px solid var(--accent);
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin: 12px 0;
+    }
     code {
       font-family: "Cascadia Code", Consolas, monospace;
       font-size: 13px;
@@ -61,7 +94,7 @@
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
     footer {
-      margin-top: 32px;
+      margin-top: 34px;
       padding-top: 16px;
       border-top: 1px solid var(--border);
       font-size: 13px;
@@ -69,75 +102,101 @@
       display: flex;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 12px;
     }
+    .footer-links { display: flex; gap: 16px; }
   </style>
 </head>
 <body>
   <main>
-    <div class="badge">Autocut Time Logger · Legal</div>
-    <h1>Terms of Service</h1>
+    <div class="topbar">
+      <div class="badge">Autocut Time Logger · UXP Plugin for Adobe Premiere</div>
+      <nav class="lang-nav">
+        <a href="#en">English</a>
+        <a href="#pt-br">Português (BR)</a>
+      </nav>
+    </div>
+    <h1>Terms of Service (EULA) / Termos de Serviço</h1>
     <div class="meta">
-      <strong>Effective Date:</strong> December 1, 2026 &nbsp;·&nbsp;
+      <strong>Effective Date / Vigência:</strong> December 1, 2026 (1º de dezembro de 2026) &nbsp;·&nbsp;
       <strong>Plugin ID:</strong> <code>74b7f7d1</code> &nbsp;·&nbsp;
-      <strong>Platform:</strong> Adobe Premiere Pro (25.6+)
+      <strong>Compatibility:</strong> Premiere Pro 25.6+ (Windows &amp; macOS)
     </div>
 
-    <h2>1. Acceptance of Terms</h2>
-    <p>By subscribing to, downloading, installing, or using <strong>Autocut Time Logger</strong> ("the Plugin"), you agree to these Terms of Service ("Terms"). If you do not agree, do not purchase, install, or use the Plugin.</p>
+    <section id="en">
+      <h3>English (EN)</h3>
 
-    <h2>2. Proprietary Commercial License</h2>
-    <p>Autocut Time Logger is proprietary commercial software owned by Joel Lucas Moura. Subject to maintaining an active paid subscription through <strong>Adobe Creative Cloud Marketplace / Adobe Exchange</strong> and complying with these Terms, Joel Lucas Moura grants you a limited, non-exclusive, non-transferable, non-sublicensable, revocable license to install and use the Plugin in compatible versions of Adobe Premiere Pro for personal or commercial video-editing workflows. All rights not expressly granted are reserved.</p>
+      <h2>1. Acceptance &amp; Contractual Independence (Legal Separation)</h2>
+      <p>By subscribing to, installing, or using <strong>Autocut Time Logger</strong> ("the Plugin"), you agree to this End-User License Agreement and Terms of Service ("Terms").</p>
+      <div class="notice-box">
+        <strong>Legal Separation:</strong> This agreement is solely between you ("User") and <strong>Joel Lucas Moura ("Developer")</strong>. <strong>Adobe Inc.</strong> and its commercial partners (including FastSpring) are not parties to this EULA and have no warranty, maintenance, or technical support obligations regarding the Plugin.
+      </div>
 
-    <h2>3. Monthly Subscription, Billing, Cancellation &amp; Refunds</h2>
-    <ul>
-      <li><strong>Subscription &amp; Billing:</strong> Autocut Time Logger is offered as a paid monthly subscription distributed and billed exclusively through Adobe Creative Cloud Marketplace / Adobe Exchange. Pricing, applicable taxes, payment processing, and recurring monthly renewals are handled directly by Adobe under your Adobe account terms.</li>
-      <li><strong>Cancellation:</strong> You may manage or cancel your monthly subscription at any time through your Adobe Creative Cloud / Adobe Exchange account settings. Your license ends when your paid billing period expires after cancellation.</li>
-      <li><strong>Refunds:</strong> Refund requests and billing inquiries are governed by Adobe Creative Cloud Marketplace / Adobe Exchange refund policies.</li>
-    </ul>
+      <h2>2. Proprietary Commercial License</h2>
+      <p>Autocut Time Logger is proprietary commercial software owned exclusively by Joel Lucas Moura. While you maintain an active paid subscription via the <strong>Adobe Creative Cloud Marketplace</strong>, you are granted a limited, non-exclusive, non-transferable, non-sublicensable, revocable license to install and use the Plugin in compatible versions of <strong>Adobe Premiere</strong> (<strong>Premiere Pro 25.6</strong> and later on Windows and macOS) for personal or commercial editing workflows.</p>
 
-    <h2>4. Compatibility and Requirements</h2>
-    <ul>
-      <li>Requires <strong>Adobe Premiere Pro 25.6 or later</strong> on supported macOS or Windows systems.</li>
-      <li>Future Adobe Premiere Pro host updates may change UXP API behavior; uninterrupted compatibility with every future host release cannot be guaranteed.</li>
-    </ul>
+      <h2>3. Recurring Subscription, Renewal, Cancellation &amp; Refunds</h2>
+      <ul>
+        <li><strong>Billing &amp; Auto-Renewal:</strong> Subscription billing (monthly and/or annual), global taxes/VAT, and recurring renewals are managed exclusively by the <strong>Adobe Creative Cloud Marketplace</strong> and its Merchant of Record (<strong>FastSpring</strong>), subject to their respective Terms of Sale.</li>
+        <li><strong>Cancellation &amp; Refunds:</strong> Manage or cancel your subscription or request eligible refunds directly through your <strong>Adobe Creative Cloud Marketplace</strong> account or the management link in your FastSpring purchase receipt.</li>
+      </ul>
 
-    <h2>5. User Responsibility &amp; Project Backups</h2>
-    <p>Autocut Time Logger sets In/Out marks on your Source Monitor clip and inserts cuts and markers into your active Timeline Sequence via Premiere Pro's undoable transaction API. You are solely responsible for reviewing generated cuts, verifying timecode modes (<code>REL</code> vs. <code>ABS</code>), and maintaining regular backups of your <code>.prproj</code> files and source media.</p>
+      <h2>4. Preservation of Local Files</h2>
+      <p>If your subscription is canceled or expires, or if you uninstall the Plugin, <strong>100% of your local files, Adobe Premiere projects (<code>.prproj</code>), media, transcripts, and spreadsheets remain completely intact on your computer</strong>. The Plugin never locks or stores user assets on external servers.</p>
 
-    <h2>6. Intellectual Property &amp; Trademarks</h2>
-    <ul>
-      <li>All Plugin code, binaries, interface design, and documentation are the exclusive intellectual property of Joel Lucas Moura.</li>
-      <li>You retain 100% ownership of all media, transcripts, scripts, and projects processed with the Plugin.</li>
-      <li><strong>Adobe</strong>, <strong>Adobe Premiere Pro</strong>, <strong>Adobe Exchange</strong>, and <strong>Creative Cloud</strong> are registered trademarks of Adobe Inc. Autocut Time Logger is an independent third-party commercial plugin and is not affiliated with, endorsed by, or sponsored by Adobe Inc.</li>
-    </ul>
+      <h2>5. Intellectual Property, Prohibited Uses &amp; Trademarks</h2>
+      <ul>
+        <li>You may not copy, resell, redistribute, sublicense, decompile, reverse engineer, or bypass licensing checks of the Plugin or its <code>.ccx</code> package.</li>
+        <li>You retain 100% ownership of all video footage, audio, scripts, and projects processed with the Plugin.</li>
+        <li><strong>Adobe</strong>, <strong>Adobe Premiere</strong>, <strong>Premiere Pro</strong>, and <strong>Adobe Creative Cloud Marketplace</strong> are registered trademarks of Adobe Inc. Autocut Time Logger is an independent third-party plugin and is not affiliated with, endorsed by, or sponsored by Adobe Inc.</li>
+      </ul>
 
-    <h2>7. Prohibited Uses</h2>
-    <ul>
-      <li>Copying, reselling, redistributing, renting, leasing, sublicensing, or sharing the Plugin or its <code>.ccx</code> package files.</li>
-      <li>Modifying, decompiling, reverse engineering, or creating derivative works from the Plugin.</li>
-      <li>Attempting to bypass or circumvent Adobe Creative Cloud licensing or entitlement checks.</li>
-      <li>Using the Plugin in violation of any applicable laws.</li>
-    </ul>
+      <h2>6. Disclaimer ("AS IS"), Limitation of Liability &amp; Governing Law</h2>
+      <p>THE PLUGIN IS PROVIDED <strong>"AS IS"</strong> AND <strong>"AS AVAILABLE"</strong> WITHOUT WARRANTIES OF ANY KIND. Always maintain backups of your <code>.prproj</code> files and media before running batch operations. TO THE MAXIMUM EXTENT PERMITTED BY LAW, JOEL LUCAS MOURA SHALL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, AND TOTAL CUMULATIVE LIABILITY SHALL NOT EXCEED SUBSCRIPTION FEES PAID IN THE PRECEDING THREE (3) MONTHS.</p>
+      <p>These Terms are governed by the laws of the <strong>Federative Republic of Brazil</strong> (Brazilian Software Law No. 9.609/1998, Marco Civil da Internet Law No. 12.965/2014, and LGPD Law No. 13.709/2018) with international validity.</p>
+    </section>
 
-    <h2>8. Disclaimer of Warranties</h2>
-    <p>THE PLUGIN IS PROVIDED <strong>"AS IS"</strong> AND <strong>"AS AVAILABLE"</strong>, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TIMECODE PARSING ACCURACY, OR NON-INFRINGEMENT.</p>
+    <hr class="section-divider">
 
-    <h2>9. Limitation of Liability</h2>
-    <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, JOEL LUCAS MOURA SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF DATA, PROJECT FILES, PROFITS, OR REVENUE ARISING OUT OF OR IN CONNECTION WITH YOUR USE OR INABILITY TO USE THE PLUGIN. TOTAL CUMULATIVE LIABILITY SHALL NOT EXCEED THE SUBSCRIPTION FEES PAID BY YOU FOR THE PLUGIN IN THE THREE (3) MONTHS PRECEDING THE CLAIM.</p>
+    <section id="pt-br" lang="pt-BR">
+      <h3>Português (PT-BR)</h3>
 
-    <h2>10. Updates and Termination</h2>
-    <p>We may update, modify, or discontinue the Plugin or these Terms at any time. Your license terminates automatically upon breach of these Terms or upon expiration or cancellation of your subscription. You may stop using the Plugin at any time by canceling your subscription and uninstalling it from Adobe Creative Cloud / Premiere Pro.</p>
+      <h2>1. Aceitação e Independência Contratual (Separação Legal)</h2>
+      <p>Ao assinar, instalar ou usar o <strong>Autocut Time Logger</strong> ("o Plugin"), você concorda com este Contrato de Licença de Usuário Final (EULA) e Termos de Serviço ("Termos").</p>
+      <div class="notice-box">
+        <strong>Independência Contratual:</strong> Este EULA é celebrado exclusivamente entre <strong>Usuário e Desenvolvedor (Joel Lucas Moura)</strong>. A <strong>Adobe Inc.</strong> e seus parceiros comerciais (incluindo a FastSpring) não são partes deste contrato e não têm obrigação de garantia ou suporte técnico pelo Plugin.
+      </div>
 
-    <h2>11. Contact &amp; Support</h2>
-    <p><strong>Joel Lucas Moura</strong><br>
-      Email: <a href="mailto:falecomjoellucas@gmail.com">falecomjoellucas@gmail.com</a><br>
-      Support: <a href="https://www.linkedin.com/in/joellucasmoura/" target="_blank" rel="noopener noreferrer">linkedin.com/in/joellucasmoura</a>
-    </p>
+      <h2>2. Licença Comercial Proprietária</h2>
+      <p>O Autocut Time Logger é software comercial proprietário de titularidade exclusiva de Joel Lucas Moura. Enquanto mantiver assinatura paga ativa no <strong>Adobe Creative Cloud Marketplace</strong>, você recebe licença limitada, não exclusiva, intransferível, não sublicenciável e revogável para usar o Plugin em versões compatíveis do <strong>Adobe Premiere</strong> (<strong>Premiere Pro 25.6</strong> e posteriores no Windows e macOS), para fins pessoais ou comerciais.</p>
+
+      <h2>3. Assinatura Recorrente, Renovação, Cancelamento e Reembolsos</h2>
+      <ul>
+        <li><strong>Cobrança e Renovação:</strong> A cobrança recorrente (mensal/anual), renovação automática e impostos/VAT são gerenciados exclusivamente pelo <strong>Adobe Creative Cloud Marketplace</strong> e seu Merchant of Record (<strong>FastSpring</strong>), conforme os respectivos Termos de Venda.</li>
+        <li><strong>Cancelamento e Reembolsos:</strong> Gerencie ou cancele sua assinatura e solicite reembolsos diretamente na sua conta do <strong>Adobe Creative Cloud Marketplace</strong> ou pelo link do recibo da FastSpring.</li>
+      </ul>
+
+      <h2>4. Preservação dos Arquivos Locais</h2>
+      <p>Em caso de cancelamento ou expiração da assinatura, <strong>todos os seus arquivos locais, projetos do Adobe Premiere (<code>.prproj</code>), mídias e transcrições permanecem 100% intactos no seu computador</strong>.</p>
+
+      <h2>5. Propriedade Intelectual, Proibições e Marcas Registradas</h2>
+      <ul>
+        <li>É proibido copiar, revender, redistribuir, sublicenciar, descompilar, fazer engenharia reversa ou burlar o licenciamento do Plugin ou de seu arquivo <code>.ccx</code>.</li>
+        <li>Você mantém 100% da propriedade de todos os seus vídeos, áudios, roteiros e projetos.</li>
+        <li><strong>Adobe</strong>, <strong>Adobe Premiere</strong>, <strong>Premiere Pro</strong> e <strong>Adobe Creative Cloud Marketplace</strong> são marcas registradas da Adobe Inc. O Autocut Time Logger é um plugin independente de terceiros, sem vínculo ou endosso da Adobe Inc.</li>
+      </ul>
+
+      <h2>6. Isenção ("AS IS"), Limitação de Responsabilidade e Jurisdição</h2>
+      <p>O PLUGIN É FORNECIDO <strong>"COMO ESTÁ" ("AS IS")</strong> E <strong>"CONFORME DISPONÍVEL"</strong>, SEM GARANTIAS EXPRESSAS OU IMPLÍCITAS. Mantenha sempre backups dos seus projetos <code>.prproj</code> antes de edições em lote. A responsabilidade total acumulada do desenvolvedor limita-se aos valores pagos nos 3 (três) meses anteriores à reclamação.</p>
+      <p>Estes Termos são regidos pelas leis do <strong>Brasil</strong> (Lei do Software nº 9.609/1998, Marco Civil da Internet nº 12.965/2014 e LGPD nº 13.709/2018), com validade internacional.</p>
+    </section>
 
     <footer>
       <span>&copy; 2026 Joel Lucas Moura — Autocut Time Logger</span>
-      <a href="./privacy.html">&larr; Privacy Policy</a>
+      <div class="footer-links">
+        <a href="./privacy.html">Privacy Policy / Privacidade</a>
+        <a href="./help.html">Help &amp; Support / Ajuda</a>
+      </div>
     </footer>
   </main>
 </body>
