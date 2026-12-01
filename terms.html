@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service — Autocut Time Logger</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --card: #121722;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #ff5500;
+      --cyan: #22d3ee;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 36px 40px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(255, 85, 0, 0.12);
+      border: 1px solid rgba(255, 85, 0, 0.3);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; color: #fff; }
+    .meta { color: var(--muted); font-size: 13.5px; margin-bottom: 28px; border-bottom: 1px solid var(--border); padding-bottom: 18px; }
+    h2 { color: #fff; font-size: 18px; margin-top: 28px; margin-bottom: 10px; }
+    p, li { color: var(--text); font-size: 15px; }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    code {
+      font-family: "Cascadia Code", Consolas, monospace;
+      font-size: 13px;
+      color: var(--cyan);
+      background: rgba(255, 255, 255, 0.05);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">Autocut Time Logger · Legal</div>
+    <h1>Terms of Service</h1>
+    <div class="meta">
+      <strong>Effective Date:</strong> December 1, 2026 &nbsp;·&nbsp;
+      <strong>Plugin ID:</strong> <code>74b7f7d1</code> &nbsp;·&nbsp;
+      <strong>Platform:</strong> Adobe Premiere Pro (25.6+)
+    </div>
+
+    <h2>1. Acceptance of Terms</h2>
+    <p>By downloading, installing, or using <strong>Autocut Time Logger</strong> ("the Plugin"), you agree to these Terms of Service ("Terms"). If you do not agree, do not install or use the Plugin.</p>
+
+    <h2>2. License Grant</h2>
+    <p>Subject to your compliance with these Terms and applicable marketplace or Apache License 2.0 terms, Joel Lucas Moura grants you a non-exclusive, non-transferable, revocable license to install and use the Plugin in compatible versions of Adobe Premiere Pro for personal or commercial video-editing workflows.</p>
+
+    <h2>3. Compatibility and Requirements</h2>
+    <ul>
+      <li>Requires <strong>Adobe Premiere Pro 25.6 or later</strong> on supported macOS or Windows systems.</li>
+      <li>Future Adobe Premiere Pro host updates may change UXP API behavior; uninterrupted compatibility with every future host release is not guaranteed.</li>
+    </ul>
+
+    <h2>4. User Responsibility &amp; Project Backups</h2>
+    <p>Autocut Time Logger sets In/Out marks on your Source Monitor clip and inserts cuts and markers into your active Timeline Sequence via Premiere Pro's undoable transaction API. You are solely responsible for reviewing generated cuts, verifying timecode modes (<code>REL</code> vs. <code>ABS</code>), and maintaining regular backups of your <code>.prproj</code> files and source media.</p>
+
+    <h2>5. Intellectual Property &amp; Trademarks</h2>
+    <ul>
+      <li>All Plugin code, interface design, and documentation belong to Joel Lucas Moura.</li>
+      <li>You retain 100% ownership of all media, transcripts, scripts, and projects processed with the Plugin.</li>
+      <li><strong>Adobe</strong>, <strong>Adobe Premiere Pro</strong>, and <strong>Creative Cloud</strong> are registered trademarks of Adobe Inc. Autocut Time Logger is an independent third-party plugin and is not affiliated with, endorsed by, or sponsored by Adobe Inc.</li>
+    </ul>
+
+    <h2>6. Prohibited Uses</h2>
+    <p>You agree not to misrepresent the origin of the Plugin, redistribute modified builds under the name "Autocut Time Logger" implying official endorsement without permission, or use the Plugin in violation of applicable laws.</p>
+
+    <h2>7. Disclaimer of Warranties</h2>
+    <p>THE PLUGIN IS PROVIDED <strong>"AS IS"</strong> AND <strong>"AS AVAILABLE"</strong>, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TIMECODE PARSING ACCURACY, OR NON-INFRINGEMENT.</p>
+
+    <h2>8. Limitation of Liability</h2>
+    <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, JOEL LUCAS MOURA SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF DATA, PROJECT FILES, PROFITS, OR REVENUE ARISING FROM YOUR USE OR INABILITY TO USE THE PLUGIN.</p>
+
+    <h2>9. Updates and Termination</h2>
+    <p>We may update, modify, or discontinue the Plugin or these Terms at any time. You may stop using the Plugin at any time by uninstalling it from Adobe Creative Cloud / Premiere Pro.</p>
+
+    <h2>10. Contact &amp; Support</h2>
+    <p><strong>Joel Lucas Moura</strong><br>
+      Email: <a href="mailto:falecomjoellucas@gmail.com">falecomjoellucas@gmail.com</a><br>
+      Support: <a href="https://www.linkedin.com/in/joellucasmoura/" target="_blank" rel="noopener noreferrer">linkedin.com/in/joellucasmoura</a>
+    </p>
+
+    <footer>
+      <span>&copy; 2026 Joel Lucas Moura — Autocut Time Logger</span>
+      <a href="./privacy.html">&larr; Privacy Policy</a>
+    </footer>
+  </main>
+</body>
+</html>
