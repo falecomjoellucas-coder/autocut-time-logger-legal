@@ -10,69 +10,81 @@
 
 ## 1. Acceptance of Terms
 
-By downloading, installing, or using **Autocut Time Logger** ("the Plugin"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not install or use the Plugin.
+By subscribing to, downloading, installing, or using **Autocut Time Logger** ("the Plugin"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not purchase, install, or use the Plugin.
 
 ---
 
-## 2. License Grant
+## 2. Proprietary Commercial License
 
-Subject to your compliance with these Terms and the applicable license terms (Apache License 2.0, where applicable via source distribution, or Adobe Creative Cloud Marketplace terms when installed via Adobe Exchange), Joel Lucas Moura grants you a non-exclusive, non-transferable, revocable license to install and use the Plugin on compatible versions of Adobe Premiere Pro for personal or commercial video-editing workflows.
+Autocut Time Logger is proprietary commercial software owned by Joel Lucas Moura. Subject to maintaining an active paid subscription through **Adobe Exchange / Adobe Creative Cloud Marketplace** and complying with these Terms, Joel Lucas Moura grants you a limited, non-exclusive, non-transferable, non-sublicensable, revocable license to install and use the Plugin in compatible versions of Adobe Premiere Pro for personal or commercial video-editing workflows.
+
+All rights not expressly granted to you are reserved by Joel Lucas Moura.
 
 ---
 
-## 3. Compatibility and Requirements
+## 3. Monthly Subscription, Billing, Cancellation & Refunds
+
+- **Subscription & Billing:** Autocut Time Logger is offered as a paid monthly subscription distributed and billed exclusively through **Adobe Creative Cloud Marketplace / Adobe Exchange**. Pricing, taxes, payment methods, and recurring monthly renewals are handled by Adobe in accordance with your Adobe account terms.
+- **Cancellation:** You may manage or cancel your monthly subscription at any time directly through your Adobe Creative Cloud account / Adobe Exchange subscription settings. Upon expiration or cancellation of your subscription, your license to use the Plugin terminates.
+- **Refunds:** Refund requests and billing disputes are governed by Adobe Creative Cloud Marketplace / Adobe Exchange refund policies.
+
+---
+
+## 4. Compatibility and Requirements
 
 - The Plugin requires **Adobe Premiere Pro 25.6 or later** running on a supported version of macOS or Windows.
-- Because the Plugin relies on Adobe's UXP host APIs, future changes or updates to Adobe Premiere Pro may affect certain features. While we strive to maintain compatibility, uninterrupted compatibility with every future host release is not guaranteed.
+- Because the Plugin relies on Adobe's UXP host APIs, future changes or updates to Adobe Premiere Pro may affect certain features. While we actively work to maintain compatibility, uninterrupted compatibility with every future host release cannot be guaranteed.
 
 ---
 
-## 4. User Responsibility & Project Backups
+## 5. User Responsibility & Project Backups
 
-Autocut Time Logger modifies In/Out points on your Source Monitor clip and inserts cuts and markers into your active Timeline Sequence using Premiere Pro's undoable transaction API.
+Autocut Time Logger sets In/Out points on your Source Monitor clip and inserts cuts and markers into your active Timeline Sequence using Premiere Pro's undoable transaction API.
 
-- You remain solely responsible for reviewing all generated cuts, timecode references (`REL` vs. `ABS`), and timeline edits.
-- **Always maintain regular backups** of your Adobe Premiere Pro project files (`.prproj`) and source media before running bulk automated edits.
+- You remain solely responsible for reviewing all generated cuts, verifying timecode reference modes (`REL` vs. `ABS`), and approving timeline edits.
+- **Always maintain regular backups** of your Adobe Premiere Pro project files (`.prproj`) and source media before running automated batch edits.
 
 ---
 
-## 5. Intellectual Property & Trademarks
+## 6. Intellectual Property & Trademarks
 
-- All source code, design, and documentation of Autocut Time Logger belong to Joel Lucas Moura (subject to any open-source license terms included in the distribution).
+- All source code, binaries, design assets, and documentation of Autocut Time Logger are the exclusive intellectual property of Joel Lucas Moura and are protected by copyright laws.
 - You retain 100% ownership of all video footage, audio, scripts, transcripts, and Premiere Pro projects you process with the Plugin.
-- **Adobe**, **Adobe Premiere Pro**, and **Creative Cloud** are registered trademarks of Adobe Inc. Autocut Time Logger is an independent third-party plugin and is not affiliated with, endorsed by, or sponsored by Adobe Inc.
+- **Adobe**, **Adobe Premiere Pro**, **Adobe Exchange**, and **Creative Cloud** are registered trademarks of Adobe Inc. Autocut Time Logger is an independent third-party commercial plugin and is not affiliated with, endorsed by, or sponsored by Adobe Inc.
 
 ---
 
-## 6. Prohibited Uses
+## 7. Prohibited Uses
 
 You agree not to:
-- Misrepresent the origin of the Plugin or redistribute modified versions under the exact name "Autocut Time Logger" implying official endorsement by the developer without permission.
+- Copy, resell, redistribute, rent, lease, sublicense, share, or publish the Plugin or its `.ccx` package files.
+- Modify, adapt, decompile, reverse engineer, or create derivative works based on the Plugin's source code or interface.
+- Circumvent or attempt to bypass Adobe Creative Cloud licensing or entitlement checks.
 - Use the Plugin in violation of any applicable local, national, or international laws.
 
 ---
 
-## 7. Disclaimer of Warranties
+## 8. Disclaimer of Warranties
 
 THE PLUGIN IS PROVIDED **"AS IS"** AND **"AS AVAILABLE"**, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY OF TIMECODE PARSING, OR NON-INFRINGEMENT.
 
 ---
 
-## 8. Limitation of Liability
+## 9. Limitation of Liability
 
-TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL JOEL LUCAS MOURA BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF DATA, PROJECT FILES, PROFITS, OR REVENUE ARISING OUT OF OR IN CONNECTION WITH YOUR USE OR INABILITY TO USE THE PLUGIN.
-
----
-
-## 9. Updates and Termination
-
-We may update, modify, or discontinue the Plugin or these Terms at any time. Your right to use the Plugin terminates automatically if you fail to comply with these Terms. You may terminate your use at any time by uninstalling the Plugin from Adobe Creative Cloud / Premiere Pro.
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL JOEL LUCAS MOURA BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF DATA, PROJECT FILES, PROFITS, OR REVENUE ARISING OUT OF OR IN CONNECTION WITH YOUR USE OR INABILITY TO USE THE PLUGIN. IN NO EVENT SHALL THE DEVELOPER'S TOTAL CUMULATIVE LIABILITY EXCEED THE SUBSCRIPTION FEES PAID BY YOU FOR THE PLUGIN IN THE THREE (3) MONTHS PRECEDING THE CLAIM.
 
 ---
 
-## 10. Contact & Support
+## 10. Updates and Termination
 
-For questions, bug reports, or support regarding these Terms or Autocut Time Logger, please contact:
+We may update, improve, or discontinue the Plugin or update these Terms from time to time. Your license terminates automatically if you fail to comply with these Terms or if your subscription expires or is canceled. Upon termination, you must stop using and uninstall the Plugin.
+
+---
+
+## 11. Contact & Support
+
+For questions, bug reports, or technical support regarding Autocut Time Logger, please contact:
 
 **Joel Lucas Moura**  
 Email: [falecomjoellucas@gmail.com](mailto:falecomjoellucas@gmail.com)  

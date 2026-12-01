@@ -24,7 +24,7 @@ The Plugin does **not** collect or transmit:
 - Transcripts, subtitles, scripts, spreadsheets, or timecode notes
 - Telemetry, crash reports, cookies, or tracking analytics
 
-No user account, login, or external API key is required to use Autocut Time Logger.
+No separate third-party user account, login, or external API key is required inside Autocut Time Logger. Subscription billing and payment processing are handled exclusively by **Adobe Creative Cloud Marketplace / Adobe Exchange** — the developer never receives, processes, or stores your payment card or billing details.
 
 ---
 
